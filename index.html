@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lael O'Shaughnessy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FDF6EC',
+            ink: '#2B2B2B',
+            tomato: '#E4572E',
+            moss: '#4A7C59',
+            mustard: '#F4C95D',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Source Sans 3', 'Segoe UI', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-cream text-ink font-sans">
+  <div class="topbar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap-wide">
+      <a class="site-name" href="index.html">Lael O'Shaughnessy</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="essays.html">Essays</a></li>
+          <li><a href="fiction.html">Fiction</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://yourinternetmomfriend.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="header-rule" aria-hidden="true"></div>
+
+  <main class="page">
+    <div class="wrap-wide">
+      <!-- EDIT: homepage greeting -->
+      <h1>[ONE-SENTENCE GREETING — 15 words or so]</h1>
+
+      <div class="photo-frame">
+        <!-- EDIT: homepage photo — replace images/lael.jpg; edit the alt text -->
+        <img class="photo photo-square home-photo" src="images/lael.jpg" alt="[ALT TEXT — short description of the photo]">
+      </div>
+
+      <nav class="tile-grid" aria-label="Sections">
+        <a class="tile tile-tomato" href="essays.html">
+          <!-- EDIT: essays tile label -->
+          <span class="tile-label">[TILE LABEL — 1 to 3 words]</span>
+        </a>
+        <a class="tile tile-moss" href="fiction.html">
+          <!-- EDIT: fiction tile label -->
+          <span class="tile-label">[TILE LABEL — 1 to 3 words]</span>
+        </a>
+        <a class="tile tile-mustard" href="coaching.html">
+          <!-- EDIT: coaching tile label -->
+          <span class="tile-label">[TILE LABEL — 1 to 3 words]</span>
+        </a>
+        <a class="tile tile-ink" href="https://yourinternetmomfriend.substack.com/" target="_blank" rel="noopener noreferrer">
+          <!-- EDIT: newsletter tile label -->
+          <span class="tile-label">[TILE LABEL — 1 to 3 words]</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap-wide">
+      <p class="footer-name">Lael O'Shaughnessy</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="essays.html">Essays</a></li>
+          <li><a href="fiction.html">Fiction</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://yourinternetmomfriend.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

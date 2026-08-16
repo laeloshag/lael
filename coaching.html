@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coaching — Lael O'Shaughnessy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FDF6EC',
+            ink: '#2B2B2B',
+            tomato: '#E4572E',
+            moss: '#4A7C59',
+            mustard: '#F4C95D',
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Source Sans 3', 'Segoe UI', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-cream text-ink font-sans">
+  <div class="topbar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap-wide">
+      <a class="site-name" href="index.html">Lael O'Shaughnessy</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="essays.html">Essays</a></li>
+          <li><a href="fiction.html">Fiction</a></li>
+          <li><a href="coaching.html" aria-current="page">Coaching</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://yourinternetmomfriend.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="header-rule" aria-hidden="true"></div>
+
+  <main>
+    <div class="page-intro">
+      <div class="wrap">
+        <h1>Coaching</h1>
+        <!-- EDIT: coaching who this is for -->
+        <p>[WHO THIS IS FOR — 2 to 3 sentences]</p>
+      </div>
+    </div>
+
+    <section class="band band-mustard">
+      <div class="wrap">
+        <!-- EDIT: coaching sessions header -->
+        <h2>[WHAT THE FIVE SESSIONS COVER]</h2>
+        <ol class="session-list">
+          <li>
+            <!-- EDIT: coaching session 1 -->
+            [SESSION 1 — 1 to 2 sentences]
+          </li>
+          <li>
+            <!-- EDIT: coaching session 2 -->
+            [SESSION 2 — 1 to 2 sentences]
+          </li>
+          <li>
+            <!-- EDIT: coaching session 3 -->
+            [SESSION 3 — 1 to 2 sentences]
+          </li>
+          <li>
+            <!-- EDIT: coaching session 4 -->
+            [SESSION 4 — 1 to 2 sentences]
+          </li>
+          <li>
+            <!-- EDIT: coaching session 5 -->
+            [SESSION 5 — 1 to 2 sentences]
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band band-tomato">
+      <div class="wrap">
+        <!-- EDIT: coaching pricing header -->
+        <h2>[PRICING]</h2>
+        <!-- EDIT: coaching pricing details -->
+        <p>[PRICING DETAILS — a few sentences, or a short list]</p>
+      </div>
+    </section>
+
+    <section class="band band-moss">
+      <div class="wrap">
+        <!-- EDIT: coaching AI policy header -->
+        <h2>[MY AI POLICY]</h2>
+        <!-- EDIT: coaching AI policy -->
+        <p>[MY AI POLICY — 1 short paragraph]</p>
+      </div>
+    </section>
+
+    <section class="page-follow">
+      <div class="wrap">
+        <!-- EDIT: coaching contact form -->
+        <form class="form-stack" name="coaching" method="POST" netlify data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="coaching">
+          <p class="honeypot">
+            <label>bot-field <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>
+            Student's grade year
+            <input type="text" name="grade-year" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" required></textarea>
+          </label>
+          <!-- EDIT: coaching form submit button -->
+          <button class="form-submit" type="submit">[SUBMIT — 1 to 3 words]</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap-wide">
+      <p class="footer-name">Lael O'Shaughnessy</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="essays.html">Essays</a></li>
+          <li><a href="fiction.html">Fiction</a></li>
+          <li><a href="coaching.html" aria-current="page">Coaching</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://yourinternetmomfriend.substack.com/" target="_blank" rel="noopener noreferrer">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
