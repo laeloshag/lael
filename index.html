@@ -10,6 +10,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
+      corePlugins: { preflight: false },
       theme: {
         extend: {
           colors: {
@@ -56,7 +57,7 @@
 
       <div class="photo-frame">
         <!-- EDIT: homepage photo — replace images/lael.jpg; edit the alt text -->
-        <img class="photo home-photo" src="images/lael.jpg" alt="[ALT TEXT — short description of the photo]">
+        <img class="photo photo-square home-photo" src="images/lael.jpg" alt="[ALT TEXT — short description of the photo]">
       </div>
 
       <nav class="tile-grid" aria-label="Sections">

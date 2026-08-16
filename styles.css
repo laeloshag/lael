@@ -38,8 +38,8 @@ h3,
 }
 
 h1 {
-  font-size: 1.85rem;
-  font-weight: 650;
+  font-size: 2rem;
+  font-weight: 600;
   margin: 0 0 1.25rem;
 }
 
@@ -135,10 +135,14 @@ a:focus-visible {
 
 .photo {
   display: block;
-  width: 100%;
-  max-width: 400px;
+  width: min(400px, 100%);
   height: auto;
   border-radius: 18px;
+  object-fit: cover;
+}
+
+.photo-square {
+  aspect-ratio: 1;
   object-fit: cover;
 }
 
@@ -189,7 +193,7 @@ a:focus-visible {
   padding: 2.25rem 0;
 }
 
-.band-mustard { background: var(--mustard); }
+.band-mustard { background: var(--mustard); color: var(--ink); }
 .band-tomato {
   background: var(--tomato);
   color: var(--cream);
@@ -200,6 +204,35 @@ a:focus-visible {
 }
 .band-ink {
   background: var(--ink);
+  color: var(--cream);
+}
+
+.band-mustard h1,
+.band-mustard h2,
+.band-mustard p,
+.band-mustard li,
+.band-mustard a {
+  color: var(--ink);
+}
+
+.band-tomato h1,
+.band-tomato h2,
+.band-tomato p,
+.band-tomato li,
+.band-tomato a,
+.band-moss h1,
+.band-moss h2,
+.band-moss p,
+.band-moss li,
+.band-moss a,
+.band-ink h1,
+.band-ink h2,
+.band-ink p,
+.band-ink li,
+.band-ink a,
+.site-footer,
+.site-footer a,
+.footer-name {
   color: var(--cream);
 }
 
@@ -326,7 +359,7 @@ a:focus-visible {
 
 @media (min-width: 700px) {
   h1 {
-    font-size: 2.15rem;
+    font-size: 2.4rem;
   }
 
   .site-name {
